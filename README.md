@@ -115,4 +115,5 @@ There are 25 required capability-review groups, including each advertised worksp
 
 Use [docs/content-review.md](docs/content-review.md) for the content/claim map and [docs/launch-checklist.md](docs/launch-checklist.md) for the remaining publication steps. A successful build alone does not establish public-launch readiness.
 #   t e n d e r a b l  
+ #   t e n d e r a b l  
  
