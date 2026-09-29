@@ -1,0 +1,9 @@
+node_modules/
+dist/
+pnpm-lock.yaml
+
+# Supplied/generated assets and retained source documents.
+assets/
+client/public/
+docs/event/
+docs/website_brief_v1.2.md

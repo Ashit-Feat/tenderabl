@@ -1,0 +1,14 @@
+# Local and deployment secrets; retain the shareable configuration template.
+.env
+.env.*
+!.env.example
+
+# Generated files from the planned website stack.
+node_modules/
+dist/
+artifacts/
+*.log
+.DS_Store
+
+# Local event source files and generated artwork.
+/docs/event/

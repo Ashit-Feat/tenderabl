@@ -1,0 +1,15 @@
+# Allowlist only the build inputs. Internal briefs, events, docs and secrets never enter the context.
+**
+!package.json
+!pnpm-lock.yaml
+!tsconfig.json
+!vite.config.ts
+!Dockerfile
+!client
+!client/**
+!shared
+!shared/**
+!server
+!server/**
+!scripts
+!scripts/**

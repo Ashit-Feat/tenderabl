@@ -1,0 +1,50 @@
+{
+  "name": "tenderabl-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.4.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "tsx server/index.ts --dev",
+    "build": "tsx scripts/check-release.ts && vite build && vite build --ssr src/entry-server.tsx --outDir ../dist/render && tsx scripts/prerender.ts && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outfile=dist/index.js",
+    "start": "node dist/index.js",
+    "preview": "node dist/index.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "verify": "tsx scripts/verify-build.ts",
+    "gate": "pnpm format:check && pnpm check && pnpm test && pnpm build && pnpm verify"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/manrope": "5.3.0",
+    "@types/nodemailer": "^8.0.2",
+    "compression": "1.8.2",
+    "dotenv": "^18.0.3",
+    "express": "4.22.3",
+    "lucide-react": "0.453.0",
+    "nodemailer": "^10.0.10",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-router-dom": "7.18.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/compression": "1.8.1",
+    "@types/express": "4.17.25",
+    "@types/node": "24.13.3",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "5.2.0",
+    "esbuild": "0.25.12",
+    "prettier": "3.6.2",
+    "tailwindcss": "4.3.3",
+    "tsx": "4.23.13",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  }
+}
